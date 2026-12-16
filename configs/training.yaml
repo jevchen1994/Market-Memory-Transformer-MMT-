@@ -1,0 +1,7 @@
+# Illustrative only; no training loop is implemented yet.
+seed: 42
+batch_size: 32
+learning_rate: 0.001
+task_weights:
+  return: 1.0
+  direction: 1.0

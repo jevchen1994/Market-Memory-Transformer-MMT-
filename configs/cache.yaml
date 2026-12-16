@@ -1,0 +1,7 @@
+# Illustrative only; policies and refresh timing are not implemented yet.
+mode: exact  # exact or rolling
+rolling:
+  window_size: 128
+  refresh:
+    policy: fixed  # disabled, fixed or market-aware
+    interval_tokens: 32
