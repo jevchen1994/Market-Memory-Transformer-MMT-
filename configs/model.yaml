@@ -1,0 +1,8 @@
+# Illustrative dimensions and horizons; not consumed by an implementation.
+hidden_dim: 64
+num_heads: 4
+num_layers: 2
+dropout: 0.1
+horizons: [1, 5]
+horizon_unit: observations
+tasks: [return, direction]

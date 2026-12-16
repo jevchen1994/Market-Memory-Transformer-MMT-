@@ -1,0 +1,13 @@
+# Illustrative only: no data pipeline is implemented yet.
+streams:
+  macro:
+    enabled: true
+  micro:
+    enabled: true
+split:
+  method: chronological
+  purge_overlapping_targets: true
+normalization:
+  fit_on: train
+timestamps:
+  require_availability_time: true
