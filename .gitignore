@@ -6,6 +6,6 @@ __pycache__/
 build/
 dist/
 .ipynb_checkpoints/
-data/
+/data/
 reports/results/
 reports/figures/

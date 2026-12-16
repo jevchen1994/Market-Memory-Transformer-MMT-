@@ -13,7 +13,9 @@ def test_package_namespaces_import() -> None:
     """Every planned package namespace can be imported."""
     for name in ("mmt", "mmt.data", "mmt.models", "mmt.cache",
                  "mmt.training", "mmt.evaluation", "mmt.utils"):
-        assert import_module(name).__name__ == name
+        module = import_module(name)
+        assert module.__name__ == name
+        assert module.__file__ is not None
 
 
 def test_example_configurations_are_consistent() -> None:
